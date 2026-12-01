@@ -1,0 +1,58 @@
+{
+  "files": [
+    {
+      "asset": "sharedassets8.assets",
+      "original_sha256": "8d2882e1c99d89642dc8ba419620aa798bde4225cef703757f2ce5e466b19975",
+      "patched_sha256": "605989b1a73dac78b6be80295c38dcf2636307d7ab033a74673a250cba8f3a67",
+      "path_ids": [
+        60,
+        91
+      ]
+    },
+    {
+      "asset": "sharedassets5.assets",
+      "original_sha256": "c34da74f22af714485d014cff47c849b65ebb254c7b9625bfe6dcdbeb7b77b9a",
+      "patched_sha256": "418289d9b37cb959bed801f13fc4d6002856925faeb14b690bf2327ab45806d2",
+      "path_ids": [
+        123
+      ]
+    },
+    {
+      "asset": "sharedassets1.assets",
+      "original_sha256": "6a2314f89b6ad9510ab1ec4a2b5a7bcfd9d9ca3dbc642608254c9ba96292db02",
+      "patched_sha256": "90f671284ae8adf2eb3106e6f08e1ded2c0b466cbb20ea15dea4270cd3ee4bb5",
+      "path_ids": [
+        305,
+        368
+      ]
+    },
+    {
+      "asset": "sharedassets13.assets",
+      "original_sha256": "c30917fedf3d23c987905e937968c03ec609f265bb31e2d746f7c748422f5445",
+      "patched_sha256": "c0510801eaa11dd0bf674ad1b55a7ab192ac647d6708a300fe7562c2fcb49817",
+      "path_ids": [
+        138
+      ]
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "original_sha256": "25295d149acc6c05abca0eceb1f8b12482867d321621cab3d32a0e07a39b7240",
+      "patched_sha256": "746f80d125492c06b3beab00e218bee0a6f9b3a87d1681d06cf76a96af8be376",
+      "path_ids": [
+        502,
+        625,
+        682,
+        881,
+        1039
+      ]
+    },
+    {
+      "asset": "sharedassets2.assets",
+      "original_sha256": "24805c9f9887d54af6924dca45cd565d1bc56df797648e43f746cf71ab263492",
+      "patched_sha256": "f5967138ab2fbd54a492529417c44b7c7dcb4c8c1ed25d2af58779abf9749d6b",
+      "path_ids": [
+        256
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+*_text.csv -text whitespace=-blank-at-eol
+*_text_translated.csv -text whitespace=-blank-at-eol
+/TranslateFiles/glossary/**/*.json -text whitespace=cr-at-eol

@@ -1,0 +1,2537 @@
+{
+  "schema": 2,
+  "csv_sha256": "0eba5d4572f5802071c81b4411f3ac6f15436581eb15c6c7a007803240362b29",
+  "records": 53,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "b45614a5469461b5cf2779c5cf678cb47968010559c5b80cde0efc047ccbfaf2",
+      "region_id": "confirmed-b45614a5469461b5-0",
+      "box": [
+        72.5,
+        95.0,
+        434.5,
+        162.5
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_1039_cr_batterylabel.png",
+          "file_sha256": "9990ba7c5aa4b9de4276387550fa57f5241d488751442b20fff6f1940223bcce",
+          "image_id": "b45614a5469461b5cf2779c5cf678cb47968010559c5b80cde0efc047ccbfaf2",
+          "width": 512,
+          "height": 256,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 1039,
+            "texture_name": "cr_batterylabel"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "电池贴纸中央可辨识 BATTERY。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\19.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+      "region_id": "confirmed-9dc9ceaf0b7d5715-0",
+      "box": [
+        26.0,
+        29.0,
+        348.0,
+        62.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_502_monitor_label_safety.png",
+          "file_sha256": "0618a850bea57ed5409a37a8872dfa6594e08c7f9388536d7a8ed74283326dbd",
+          "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 502,
+            "texture_name": "monitor_label_safety"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "安全说明及下方的零件编号清晰，合并同一条警告的分行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\7.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+      "region_id": "confirmed-9dc9ceaf0b7d5715-1",
+      "box": [
+        68.0,
+        72.0,
+        445.0,
+        106.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_502_monitor_label_safety.png",
+          "file_sha256": "0618a850bea57ed5409a37a8872dfa6594e08c7f9388536d7a8ed74283326dbd",
+          "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 502,
+            "texture_name": "monitor_label_safety"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "安全说明及下方的零件编号清晰，合并同一条警告的分行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\7.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+      "region_id": "confirmed-9dc9ceaf0b7d5715-2",
+      "box": [
+        67.0,
+        114.0,
+        459.0,
+        226.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_502_monitor_label_safety.png",
+          "file_sha256": "0618a850bea57ed5409a37a8872dfa6594e08c7f9388536d7a8ed74283326dbd",
+          "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 502,
+            "texture_name": "monitor_label_safety"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "安全说明及下方的零件编号清晰，合并同一条警告的分行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\7.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+      "region_id": "confirmed-9dc9ceaf0b7d5715-3",
+      "box": [
+        67.0,
+        237.0,
+        475.0,
+        309.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_502_monitor_label_safety.png",
+          "file_sha256": "0618a850bea57ed5409a37a8872dfa6594e08c7f9388536d7a8ed74283326dbd",
+          "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 502,
+            "texture_name": "monitor_label_safety"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "安全说明及下方的零件编号清晰，合并同一条警告的分行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\7.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+      "region_id": "confirmed-9dc9ceaf0b7d5715-4",
+      "box": [
+        67.0,
+        318.0,
+        282.0,
+        354.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_502_monitor_label_safety.png",
+          "file_sha256": "0618a850bea57ed5409a37a8872dfa6594e08c7f9388536d7a8ed74283326dbd",
+          "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 502,
+            "texture_name": "monitor_label_safety"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "安全说明及下方的零件编号清晰，合并同一条警告的分行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\7.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+      "region_id": "confirmed-9dc9ceaf0b7d5715-5",
+      "box": [
+        291.0,
+        376.0,
+        414.0,
+        399.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_502_monitor_label_safety.png",
+          "file_sha256": "0618a850bea57ed5409a37a8872dfa6594e08c7f9388536d7a8ed74283326dbd",
+          "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 502,
+            "texture_name": "monitor_label_safety"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "安全说明及下方的零件编号清晰，合并同一条警告的分行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\7.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+      "region_id": "confirmed-9dc9ceaf0b7d5715-6",
+      "box": [
+        253.0,
+        405.0,
+        450.0,
+        428.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_502_monitor_label_safety.png",
+          "file_sha256": "0618a850bea57ed5409a37a8872dfa6594e08c7f9388536d7a8ed74283326dbd",
+          "image_id": "9dc9ceaf0b7d5715410f51c7b56d2541a86bf6b9502ef200c54a790fb3c17c7f",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 502,
+            "texture_name": "monitor_label_safety"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "安全说明及下方的零件编号清晰，合并同一条警告的分行。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\7.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "0c369f17f16e9d924b5e45881f2a99d44c70303b197abe5477f612ed1575386e",
+      "region_id": "confirmed-0c369f17f16e9d92-0",
+      "box": [
+        44.0,
+        62.0,
+        962.0,
+        441.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_507_CRS_label.png",
+          "file_sha256": "3b9f350d46c6dc76b8ded343cd273a3f185a64f6263e5dd15325026db120f815",
+          "image_id": "0c369f17f16e9d924b5e45881f2a99d44c70303b197abe5477f612ed1575386e",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 507,
+            "texture_name": "CRS_label"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "灰色金属牌中央印有机构缩写。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\1.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "ea0be2b6792365def89895b2abd38b966f10147896878de8145597e0ac4a9bec",
+      "region_id": "confirmed-ea0be2b6792365de-0",
+      "box": [
+        24.0,
+        692.0,
+        483.0,
+        811.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_613_bugboxlabel_back.png",
+          "file_sha256": "b614bda6a28088c4c35e4503582585987afd53fd3f8c5adc81372dfe00229c53",
+          "image_id": "ea0be2b6792365def89895b2abd38b966f10147896878de8145597e0ac4a9bec",
+          "width": 512,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 613,
+            "texture_name": "bugboxlabel_back"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "纸箱印有 BUG 1.0，下方是物流图标。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\14.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-0",
+      "box": [
+        33.0,
+        160.0,
+        380.0,
+        226.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-1",
+      "box": [
+        545.0,
+        161.0,
+        746.0,
+        220.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-2",
+      "box": [
+        92.0,
+        799.0,
+        223.0,
+        861.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-3",
+      "box": [
+        400.0,
+        799.0,
+        527.0,
+        862.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-4",
+      "box": [
+        664.0,
+        670.0,
+        796.0,
+        745.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-5",
+      "box": [
+        18.0,
+        6.0,
+        766.0,
+        70.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-6",
+      "box": [
+        5.0,
+        264.0,
+        761.0,
+        331.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-7",
+      "box": [
+        3.0,
+        392.0,
+        769.0,
+        451.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-8",
+      "box": [
+        16.0,
+        517.0,
+        706.0,
+        580.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-9",
+      "box": [
+        52.0,
+        671.0,
+        214.0,
+        736.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-10",
+      "box": [
+        302.0,
+        670.0,
+        435.0,
+        736.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-11",
+      "box": [
+        650.0,
+        818.0,
+        783.0,
+        884.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-12",
+      "box": [
+        310.0,
+        930.0,
+        489.0,
+        993.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-13",
+      "box": [
+        746.0,
+        930.0,
+        898.0,
+        1007.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+      "region_id": "confirmed-e16b9540d4227d77-14",
+      "box": [
+        86.0,
+        934.0,
+        205.0,
+        993.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_625_cr_keyboardletters.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 625,
+            "texture_name": "cr_keyboardletters"
+          }
+        },
+        {
+          "path": "sharedassets1_368_cr_keyboardletters2.png",
+          "file_sha256": "96bd6aa8571944b09e2282b7fc32a63990d1d4fd4747cb1a3053619097855ba7",
+          "image_id": "e16b9540d4227d779e462f0ebf7c4d37b22db83b1f3eaf217d2c35dbebda8cce",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 368,
+            "texture_name": "cr_keyboardletters2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\13.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+      "region_id": "confirmed-d811f60669e9772b-0",
+      "box": [
+        34.0,
+        161.0,
+        381.0,
+        226.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_682_keyboard_letters3.png",
+          "file_sha256": "671a15542f2082597882798c6bb4d6a41610fa21cb7e65026aaea22e9e893bda",
+          "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 682,
+            "texture_name": "keyboard_letters3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\12.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+      "region_id": "confirmed-d811f60669e9772b-1",
+      "box": [
+        545.0,
+        161.0,
+        745.0,
+        220.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_682_keyboard_letters3.png",
+          "file_sha256": "671a15542f2082597882798c6bb4d6a41610fa21cb7e65026aaea22e9e893bda",
+          "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 682,
+            "texture_name": "keyboard_letters3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\12.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+      "region_id": "confirmed-d811f60669e9772b-2",
+      "box": [
+        92.0,
+        799.0,
+        223.0,
+        861.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_682_keyboard_letters3.png",
+          "file_sha256": "671a15542f2082597882798c6bb4d6a41610fa21cb7e65026aaea22e9e893bda",
+          "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 682,
+            "texture_name": "keyboard_letters3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\12.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+      "region_id": "confirmed-d811f60669e9772b-3",
+      "box": [
+        401.0,
+        801.0,
+        525.0,
+        860.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_682_keyboard_letters3.png",
+          "file_sha256": "671a15542f2082597882798c6bb4d6a41610fa21cb7e65026aaea22e9e893bda",
+          "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 682,
+            "texture_name": "keyboard_letters3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\12.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+      "region_id": "confirmed-d811f60669e9772b-4",
+      "box": [
+        663.0,
+        670.0,
+        796.0,
+        745.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_682_keyboard_letters3.png",
+          "file_sha256": "671a15542f2082597882798c6bb4d6a41610fa21cb7e65026aaea22e9e893bda",
+          "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 682,
+            "texture_name": "keyboard_letters3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\12.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+      "region_id": "confirmed-d811f60669e9772b-5",
+      "box": [
+        18.0,
+        6.0,
+        766.0,
+        70.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_682_keyboard_letters3.png",
+          "file_sha256": "671a15542f2082597882798c6bb4d6a41610fa21cb7e65026aaea22e9e893bda",
+          "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 682,
+            "texture_name": "keyboard_letters3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\12.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+      "region_id": "confirmed-d811f60669e9772b-6",
+      "box": [
+        5.0,
+        264.0,
+        761.0,
+        331.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_682_keyboard_letters3.png",
+          "file_sha256": "671a15542f2082597882798c6bb4d6a41610fa21cb7e65026aaea22e9e893bda",
+          "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 682,
+            "texture_name": "keyboard_letters3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\12.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+      "region_id": "confirmed-d811f60669e9772b-7",
+      "box": [
+        3.0,
+        392.0,
+        769.0,
+        451.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_682_keyboard_letters3.png",
+          "file_sha256": "671a15542f2082597882798c6bb4d6a41610fa21cb7e65026aaea22e9e893bda",
+          "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 682,
+            "texture_name": "keyboard_letters3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\12.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+      "region_id": "confirmed-d811f60669e9772b-8",
+      "box": [
+        16.0,
+        517.0,
+        706.0,
+        580.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_682_keyboard_letters3.png",
+          "file_sha256": "671a15542f2082597882798c6bb4d6a41610fa21cb7e65026aaea22e9e893bda",
+          "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 682,
+            "texture_name": "keyboard_letters3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\12.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+      "region_id": "confirmed-d811f60669e9772b-9",
+      "box": [
+        52.0,
+        671.0,
+        214.0,
+        736.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_682_keyboard_letters3.png",
+          "file_sha256": "671a15542f2082597882798c6bb4d6a41610fa21cb7e65026aaea22e9e893bda",
+          "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 682,
+            "texture_name": "keyboard_letters3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\12.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+      "region_id": "confirmed-d811f60669e9772b-10",
+      "box": [
+        302.0,
+        670.0,
+        435.0,
+        736.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_682_keyboard_letters3.png",
+          "file_sha256": "671a15542f2082597882798c6bb4d6a41610fa21cb7e65026aaea22e9e893bda",
+          "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 682,
+            "texture_name": "keyboard_letters3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\12.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+      "region_id": "confirmed-d811f60669e9772b-11",
+      "box": [
+        650.0,
+        818.0,
+        783.0,
+        884.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_682_keyboard_letters3.png",
+          "file_sha256": "671a15542f2082597882798c6bb4d6a41610fa21cb7e65026aaea22e9e893bda",
+          "image_id": "d811f60669e9772bc9aadd2c5df09417a55899bb8cb65003842c70270ce9dc37",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 682,
+            "texture_name": "keyboard_letters3"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键帽图集。每个可翻译按键保留单独矩形；字母和数字为印刷字符。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\12.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "d26e074bb4e49d7ff63770cfc08f53ea7590a3c09c3f81f2b83cfea83f6d624e",
+      "region_id": "confirmed-d26e074bb4e49d7f-0",
+      "box": [
+        24.0,
+        693.0,
+        484.0,
+        812.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_822_bugboxlabel_front.png",
+          "file_sha256": "e4b6c60aeedb222dc61cce7c0e80e13793a579276ff66dd95f9843f6af65a4ee",
+          "image_id": "d26e074bb4e49d7ff63770cfc08f53ea7590a3c09c3f81f2b83cfea83f6d624e",
+          "width": 512,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 822,
+            "texture_name": "bugboxlabel_front"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "纸箱印有 BUG 1.0，下方是物流图标。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\10.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "c7fcefa4dcbba5953b3fbf48300fef9e73e5745dee67df510b2861e48360e5a0",
+      "region_id": "confirmed-c7fcefa4dcbba595-0",
+      "box": [
+        5.6667,
+        6.0,
+        249.3333,
+        59.6667
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_880_ctrlaltegogamelogo.png",
+          "file_sha256": "12685ea09ab7ed396c3f4dfc8af420ed0c1d662283bbd22127b3802ee03d4ccf",
+          "image_id": "c7fcefa4dcbba5953b3fbf48300fef9e73e5745dee67df510b2861e48360e5a0",
+          "width": 256,
+          "height": 64,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 880,
+            "texture_name": "ctrlaltegogamelogo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "游戏标志可辨识 Ctrl Alt Ego。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\9.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+      "region_id": "confirmed-b6d464b209a3c4ed-0",
+      "box": [
+        60.0,
+        34.0,
+        235.0,
+        78.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_881_batterywarnings.png",
+          "file_sha256": "5aad43d3b3fa03910485d87e540d2fb9c4e3721644fbe95c1163d2d3e06ccb95",
+          "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 881,
+            "texture_name": "batterywarnings"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "蓝底电池说明和黑色幽默警示，电极符号不属于正文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\8.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+      "region_id": "confirmed-b6d464b209a3c4ed-1",
+      "box": [
+        411.0,
+        33.0,
+        565.0,
+        78.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_881_batterywarnings.png",
+          "file_sha256": "5aad43d3b3fa03910485d87e540d2fb9c4e3721644fbe95c1163d2d3e06ccb95",
+          "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 881,
+            "texture_name": "batterywarnings"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "蓝底电池说明和黑色幽默警示，电极符号不属于正文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\8.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 28,
+      "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+      "region_id": "confirmed-b6d464b209a3c4ed-2",
+      "box": [
+        760.0,
+        30.0,
+        897.0,
+        85.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_881_batterywarnings.png",
+          "file_sha256": "5aad43d3b3fa03910485d87e540d2fb9c4e3721644fbe95c1163d2d3e06ccb95",
+          "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 881,
+            "texture_name": "batterywarnings"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "蓝底电池说明和黑色幽默警示，电极符号不属于正文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\8.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+      "region_id": "confirmed-b6d464b209a3c4ed-3",
+      "box": [
+        18.0,
+        137.0,
+        201.0,
+        187.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_881_batterywarnings.png",
+          "file_sha256": "5aad43d3b3fa03910485d87e540d2fb9c4e3721644fbe95c1163d2d3e06ccb95",
+          "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 881,
+            "texture_name": "batterywarnings"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "蓝底电池说明和黑色幽默警示，电极符号不属于正文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\8.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 30,
+      "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+      "region_id": "confirmed-b6d464b209a3c4ed-4",
+      "box": [
+        21.0,
+        182.0,
+        359.0,
+        225.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_881_batterywarnings.png",
+          "file_sha256": "5aad43d3b3fa03910485d87e540d2fb9c4e3721644fbe95c1163d2d3e06ccb95",
+          "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 881,
+            "texture_name": "batterywarnings"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "蓝底电池说明和黑色幽默警示，电极符号不属于正文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\8.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 31,
+      "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+      "region_id": "confirmed-b6d464b209a3c4ed-5",
+      "box": [
+        21.0,
+        223.0,
+        611.0,
+        266.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_881_batterywarnings.png",
+          "file_sha256": "5aad43d3b3fa03910485d87e540d2fb9c4e3721644fbe95c1163d2d3e06ccb95",
+          "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 881,
+            "texture_name": "batterywarnings"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "蓝底电池说明和黑色幽默警示，电极符号不属于正文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\8.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 32,
+      "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+      "region_id": "confirmed-b6d464b209a3c4ed-6",
+      "box": [
+        21.0,
+        263.0,
+        710.0,
+        306.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_881_batterywarnings.png",
+          "file_sha256": "5aad43d3b3fa03910485d87e540d2fb9c4e3721644fbe95c1163d2d3e06ccb95",
+          "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 881,
+            "texture_name": "batterywarnings"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "蓝底电池说明和黑色幽默警示，电极符号不属于正文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\8.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 33,
+      "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+      "region_id": "confirmed-b6d464b209a3c4ed-7",
+      "box": [
+        20.0,
+        303.0,
+        593.0,
+        347.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_881_batterywarnings.png",
+          "file_sha256": "5aad43d3b3fa03910485d87e540d2fb9c4e3721644fbe95c1163d2d3e06ccb95",
+          "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 881,
+            "texture_name": "batterywarnings"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "蓝底电池说明和黑色幽默警示，电极符号不属于正文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\8.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 34,
+      "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+      "region_id": "confirmed-b6d464b209a3c4ed-8",
+      "box": [
+        20.0,
+        342.0,
+        861.0,
+        388.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_881_batterywarnings.png",
+          "file_sha256": "5aad43d3b3fa03910485d87e540d2fb9c4e3721644fbe95c1163d2d3e06ccb95",
+          "image_id": "b6d464b209a3c4edd82990223979fd67fba9c7cf1f3a3420eada464446c7367e",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 881,
+            "texture_name": "batterywarnings"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "蓝底电池说明和黑色幽默警示，电极符号不属于正文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\8.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "ed0a61b9c6a9e9742bcefb76d94d7c167b86074fc898bb1b5770a67cf31f3d56",
+      "region_id": "confirmed-ed0a61b9c6a9e974-0",
+      "box": [
+        24.0,
+        692.0,
+        483.0,
+        811.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_914_bugboxlabel_right.png",
+          "file_sha256": "e041f35366d78bf1be20ee7ca5b9dbae45b39a59f559b5f71d7db652612cc3b7",
+          "image_id": "ed0a61b9c6a9e9742bcefb76d94d7c167b86074fc898bb1b5770a67cf31f3d56",
+          "width": 512,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 914,
+            "texture_name": "bugboxlabel_right"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "纸箱印有 BUG 1.0，下方是物流图标。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\15.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "3c47e40289ecaa70ce9ee94b8afb95bc0021eb3069262e0438d2dbbdb0d70db8",
+      "region_id": "confirmed-3c47e40289ecaa70-0",
+      "box": [
+        25.0,
+        693.0,
+        483.0,
+        811.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0_937_bugboxlabel_left.png",
+          "file_sha256": "72670db871727fe2333af1d4e1f67a354e5af709942449f35a24fb783101e465",
+          "image_id": "3c47e40289ecaa70ce9ee94b8afb95bc0021eb3069262e0438d2dbbdb0d70db8",
+          "width": 512,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 937,
+            "texture_name": "bugboxlabel_left"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "纸箱印有 BUG 1.0，下方是物流图标。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\3.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 35,
+      "image_id": "9d11bec4add6987366f99f9f78457899343511c952906640541e284c9efa3188",
+      "region_id": "confirmed-9d11bec4add69873-0",
+      "box": [
+        55.0,
+        29.0,
+        421.0,
+        147.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets12_49_logo.png",
+          "file_sha256": "64c0bba5606bafeed669fb91db3b206763312460e42c899937978a84f218419f",
+          "image_id": "9d11bec4add6987366f99f9f78457899343511c952906640541e284c9efa3188",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets12.assets",
+            "path_id": 49,
+            "texture_name": "logo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "绿蟹图案周围的品牌名三部分分别排布。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\6.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 36,
+      "image_id": "9d11bec4add6987366f99f9f78457899343511c952906640541e284c9efa3188",
+      "region_id": "confirmed-9d11bec4add69873-1",
+      "box": [
+        630.0,
+        35.0,
+        882.0,
+        142.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets12_49_logo.png",
+          "file_sha256": "64c0bba5606bafeed669fb91db3b206763312460e42c899937978a84f218419f",
+          "image_id": "9d11bec4add6987366f99f9f78457899343511c952906640541e284c9efa3188",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets12.assets",
+            "path_id": 49,
+            "texture_name": "logo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "绿蟹图案周围的品牌名三部分分别排布。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\6.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 37,
+      "image_id": "9d11bec4add6987366f99f9f78457899343511c952906640541e284c9efa3188",
+      "region_id": "confirmed-9d11bec4add69873-2",
+      "box": [
+        380.0,
+        361.0,
+        668.0,
+        473.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets12_49_logo.png",
+          "file_sha256": "64c0bba5606bafeed669fb91db3b206763312460e42c899937978a84f218419f",
+          "image_id": "9d11bec4add6987366f99f9f78457899343511c952906640541e284c9efa3188",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets12.assets",
+            "path_id": 49,
+            "texture_name": "logo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "绿蟹图案周围的品牌名三部分分别排布。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\6.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "abb5b67cedba453684ef171152852f2a1d3b952fafebdd97ef5330f728fc6dbb",
+      "region_id": "confirmed-abb5b67cedba4536-0",
+      "box": [
+        1205.0,
+        1586.0,
+        1324.0,
+        1621.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets13_138_Keyboard_Props_Diffuse.png",
+          "file_sha256": "2a18cb1761a0dc4e30dfd0caf90c05523d635b7c0877d5af483a716ce35f94ad",
+          "image_id": "abb5b67cedba453684ef171152852f2a1d3b952fafebdd97ef5330f728fc6dbb",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset": "sharedassets13.assets",
+            "path_id": 138,
+            "texture_name": "Keyboard Props_Diffuse"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键盘及控制台图集。确认三个可用独立小标签，其余微型控制台键帽需进一步按实际用途定范围。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\07a0041380e4742315df278379bdb1514d9ecfff3935c35704da239c9c458151\\1.png",
+        "package_hash": "86a77a7057181112ca4f195519ee587879ea1714914721f989a6b91d96e0f9a3"
+      }
+    },
+    {
+      "csv_row": 38,
+      "image_id": "abb5b67cedba453684ef171152852f2a1d3b952fafebdd97ef5330f728fc6dbb",
+      "region_id": "confirmed-abb5b67cedba4536-1",
+      "box": [
+        54.0,
+        1774.0,
+        137.0,
+        1801.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets13_138_Keyboard_Props_Diffuse.png",
+          "file_sha256": "2a18cb1761a0dc4e30dfd0caf90c05523d635b7c0877d5af483a716ce35f94ad",
+          "image_id": "abb5b67cedba453684ef171152852f2a1d3b952fafebdd97ef5330f728fc6dbb",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset": "sharedassets13.assets",
+            "path_id": 138,
+            "texture_name": "Keyboard Props_Diffuse"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键盘及控制台图集。确认三个可用独立小标签，其余微型控制台键帽需进一步按实际用途定范围。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\07a0041380e4742315df278379bdb1514d9ecfff3935c35704da239c9c458151\\1.png",
+        "package_hash": "86a77a7057181112ca4f195519ee587879ea1714914721f989a6b91d96e0f9a3"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "abb5b67cedba453684ef171152852f2a1d3b952fafebdd97ef5330f728fc6dbb",
+      "region_id": "confirmed-abb5b67cedba4536-2",
+      "box": [
+        1183.0,
+        1765.0,
+        1230.0,
+        1792.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets13_138_Keyboard_Props_Diffuse.png",
+          "file_sha256": "2a18cb1761a0dc4e30dfd0caf90c05523d635b7c0877d5af483a716ce35f94ad",
+          "image_id": "abb5b67cedba453684ef171152852f2a1d3b952fafebdd97ef5330f728fc6dbb",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset": "sharedassets13.assets",
+            "path_id": 138,
+            "texture_name": "Keyboard Props_Diffuse"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "键盘及控制台图集。确认三个可用独立小标签，其余微型控制台键帽需进一步按实际用途定范围。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\07a0041380e4742315df278379bdb1514d9ecfff3935c35704da239c9c458151\\1.png",
+        "package_hash": "86a77a7057181112ca4f195519ee587879ea1714914721f989a6b91d96e0f9a3"
+      }
+    },
+    {
+      "csv_row": 39,
+      "image_id": "6d1a16855e16bf7f1173f7e4c791077d7f83875a5495ae2e4e73e01be2ab88e5",
+      "region_id": "confirmed-6d1a16855e16bf7f-0",
+      "box": [
+        9.0,
+        3.0,
+        256.0,
+        81.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_305_cr_buttonlabels.png",
+          "file_sha256": "bc2456ecf0eed71ff964672ed3bd0b1275a01ac89bcac8e5885f420dc422bca6",
+          "image_id": "6d1a16855e16bf7f1173f7e4c791077d7f83875a5495ae2e4e73e01be2ab88e5",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 305,
+            "texture_name": "cr_buttonlabels"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "白底图集四个按钮有清楚独立的标注。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\18.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 40,
+      "image_id": "6d1a16855e16bf7f1173f7e4c791077d7f83875a5495ae2e4e73e01be2ab88e5",
+      "region_id": "confirmed-6d1a16855e16bf7f-1",
+      "box": [
+        13.0,
+        272.0,
+        164.0,
+        341.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_305_cr_buttonlabels.png",
+          "file_sha256": "bc2456ecf0eed71ff964672ed3bd0b1275a01ac89bcac8e5885f420dc422bca6",
+          "image_id": "6d1a16855e16bf7f1173f7e4c791077d7f83875a5495ae2e4e73e01be2ab88e5",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 305,
+            "texture_name": "cr_buttonlabels"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "白底图集四个按钮有清楚独立的标注。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\18.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 41,
+      "image_id": "6d1a16855e16bf7f1173f7e4c791077d7f83875a5495ae2e4e73e01be2ab88e5",
+      "region_id": "confirmed-6d1a16855e16bf7f-2",
+      "box": [
+        630.0,
+        275.0,
+        746.0,
+        338.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_305_cr_buttonlabels.png",
+          "file_sha256": "bc2456ecf0eed71ff964672ed3bd0b1275a01ac89bcac8e5885f420dc422bca6",
+          "image_id": "6d1a16855e16bf7f1173f7e4c791077d7f83875a5495ae2e4e73e01be2ab88e5",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 305,
+            "texture_name": "cr_buttonlabels"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "白底图集四个按钮有清楚独立的标注。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\18.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 42,
+      "image_id": "6d1a16855e16bf7f1173f7e4c791077d7f83875a5495ae2e4e73e01be2ab88e5",
+      "region_id": "confirmed-6d1a16855e16bf7f-3",
+      "box": [
+        9.0,
+        542.0,
+        253.0,
+        607.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_305_cr_buttonlabels.png",
+          "file_sha256": "bc2456ecf0eed71ff964672ed3bd0b1275a01ac89bcac8e5885f420dc422bca6",
+          "image_id": "6d1a16855e16bf7f1173f7e4c791077d7f83875a5495ae2e4e73e01be2ab88e5",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 305,
+            "texture_name": "cr_buttonlabels"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "白底图集四个按钮有清楚独立的标注。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\18.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 43,
+      "image_id": "ec94652487e227c83d6e25765031f1afd78056c6a4eb7c5f25369e7e16559784",
+      "region_id": "confirmed-ec94652487e227c8-0",
+      "box": [
+        33.0,
+        30.0,
+        981.0,
+        203.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_374_crselectronicslabel.png",
+          "file_sha256": "028381ae2b1812ffd99433739ef0dbc360f3d7ea59d8e7df5312bc696d77eb1b",
+          "image_id": "ec94652487e227c83d6e25765031f1afd78056c6a4eb7c5f25369e7e16559784",
+          "width": 1024,
+          "height": 256,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 374,
+            "texture_name": "crselectronicslabel"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "金属铭牌印有公司与品类。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\21.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 44,
+      "image_id": "1224bbb4be9a0042475ba3984e77f4159f3b7e717ca7fdf2c784822a8b015033",
+      "region_id": "confirmed-1224bbb4be9a0042-0",
+      "box": [
+        18.0,
+        49.5,
+        502.0,
+        190.5
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_430_solderinglabel.png",
+          "file_sha256": "869a5450b90dca6b0801a797389df706f1f58c1d5ca9633c7549ff83f55f43a9",
+          "image_id": "1224bbb4be9a0042475ba3984e77f4159f3b7e717ca7fdf2c784822a8b015033",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 430,
+            "texture_name": "solderinglabel"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "铭牌上半是型号，下半是企业标识。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\16.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 45,
+      "image_id": "1224bbb4be9a0042475ba3984e77f4159f3b7e717ca7fdf2c784822a8b015033",
+      "region_id": "confirmed-1224bbb4be9a0042-1",
+      "box": [
+        27.0,
+        421.0,
+        490.5,
+        480.5
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1_430_solderinglabel.png",
+          "file_sha256": "869a5450b90dca6b0801a797389df706f1f58c1d5ca9633c7549ff83f55f43a9",
+          "image_id": "1224bbb4be9a0042475ba3984e77f4159f3b7e717ca7fdf2c784822a8b015033",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 430,
+            "texture_name": "solderinglabel"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "铭牌上半是型号，下半是企业标识。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\16.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 46,
+      "image_id": "de53f1c34fc04b237a0360546a6ce7c9d8749db07fdb50116a28d0fdc42c8e8a",
+      "region_id": "confirmed-de53f1c34fc04b23-0",
+      "box": [
+        49.0,
+        87.0,
+        971.0,
+        435.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets2_181_testelabel.png",
+          "file_sha256": "ab207002408d7e7c135efd16f14b2850007901240c006aea25159b53d0c5c594",
+          "image_id": "de53f1c34fc04b237a0360546a6ce7c9d8749db07fdb50116a28d0fdc42c8e8a",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets2.assets",
+            "path_id": 181,
+            "texture_name": "testelabel"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "金属牌印的是设备型号。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\20.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 47,
+      "image_id": "d7b4d01ad5dcd80b4449191c6e3b3149f5f97bc79df5f0f5b8aa9fc3f5a80e40",
+      "region_id": "confirmed-d7b4d01ad5dcd80b-0",
+      "box": [
+        20.0,
+        56.0,
+        523.0,
+        213.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets2_256_advertdisplay1.png",
+          "file_sha256": "57be86aaffbf75af280970522caccd1029cd5a30012b91b794557c0bdc7c8efb",
+          "image_id": "d7b4d01ad5dcd80b4449191c6e3b3149f5f97bc79df5f0f5b8aa9fc3f5a80e40",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets2.assets",
+            "path_id": 256,
+            "texture_name": "advertdisplay1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "左右是两张不同的游戏内广告。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\11.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 48,
+      "image_id": "d7b4d01ad5dcd80b4449191c6e3b3149f5f97bc79df5f0f5b8aa9fc3f5a80e40",
+      "region_id": "confirmed-d7b4d01ad5dcd80b-1",
+      "box": [
+        591.0,
+        70.0,
+        959.0,
+        131.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets2_256_advertdisplay1.png",
+          "file_sha256": "57be86aaffbf75af280970522caccd1029cd5a30012b91b794557c0bdc7c8efb",
+          "image_id": "d7b4d01ad5dcd80b4449191c6e3b3149f5f97bc79df5f0f5b8aa9fc3f5a80e40",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets2.assets",
+            "path_id": 256,
+            "texture_name": "advertdisplay1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "左右是两张不同的游戏内广告。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\11.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 49,
+      "image_id": "22508cb258d3280dd895b5d137d3b172fe0533a54a7ac6335b5c378c5612057f",
+      "region_id": "confirmed-22508cb258d3280d-0",
+      "box": [
+        99.0,
+        146.0,
+        930.0,
+        291.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets3_105_reeltapelabel.png",
+          "file_sha256": "aec5c9df8063bcb8ac039326f630fa42db1579331606827025f49b5e2880a1ff",
+          "image_id": "22508cb258d3280dd895b5d137d3b172fe0533a54a7ac6335b5c378c5612057f",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets3.assets",
+            "path_id": 105,
+            "texture_name": "reeltapelabel"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "卷带黑底标签是编号。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\2.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 50,
+      "image_id": "5b2ceb0f96033ca87428028df8145e6c16015657ab9f8d9945454e082658ab78",
+      "region_id": "confirmed-5b2ceb0f96033ca8-0",
+      "box": [
+        260.0,
+        91.0,
+        725.0,
+        180.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5_123_defibrillator_label.png",
+          "file_sha256": "52a3c7a2eb141c99bdbcb11afd1c44053a654fbee4c3aa4a049c1a2189f3873e",
+          "image_id": "5b2ceb0f96033ca87428028df8145e6c16015657ab9f8d9945454e082658ab78",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets5.assets",
+            "path_id": 123,
+            "texture_name": "defibrillator_label"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "透明图上心形图标上方两行白字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\4.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 51,
+      "image_id": "5b2ceb0f96033ca87428028df8145e6c16015657ab9f8d9945454e082658ab78",
+      "region_id": "confirmed-5b2ceb0f96033ca8-1",
+      "box": [
+        211.0,
+        189.0,
+        816.0,
+        274.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5_123_defibrillator_label.png",
+          "file_sha256": "52a3c7a2eb141c99bdbcb11afd1c44053a654fbee4c3aa4a049c1a2189f3873e",
+          "image_id": "5b2ceb0f96033ca87428028df8145e6c16015657ab9f8d9945454e082658ab78",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "sharedassets5.assets",
+            "path_id": 123,
+            "texture_name": "defibrillator_label"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "透明图上心形图标上方两行白字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\4.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 52,
+      "image_id": "8f054cc125b7d72850153f52a7a88fa48a0f0e3695bcfed8f452ec91d652c0b4",
+      "region_id": "confirmed-8f054cc125b7d728-0",
+      "box": [
+        421.0,
+        215.0,
+        960.0,
+        382.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets8_60_stair_sign.png",
+          "file_sha256": "0774169e7c09d5a552f3ee99eb3e5b1b8a8131817efd9354712b9781211f88e2",
+          "image_id": "8f054cc125b7d72850153f52a7a88fa48a0f0e3695bcfed8f452ec91d652c0b4",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "asset": "sharedassets8.assets",
+            "path_id": 60,
+            "texture_name": "stair_sign"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "楼梯图标右侧有 Stairs。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\5.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    },
+    {
+      "csv_row": 53,
+      "image_id": "2a481c4f12af62599db3683c831f9bd4dfb0f3b5d399dc212faa4def8b25fdbc",
+      "region_id": "confirmed-2a481c4f12af6259-0",
+      "box": [
+        42.0,
+        198.0,
+        418.0,
+        254.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets8_91_merger.station.sign.baked.png",
+          "file_sha256": "805f25a07c9feb10e5ebc3d315f3644d23065617eb8a564c403be94821dff37e",
+          "image_id": "2a481c4f12af62599db3683c831f9bd4dfb0f3b5d399dc212faa4def8b25fdbc",
+          "width": 452,
+          "height": 452,
+          "provenance": {
+            "asset": "sharedassets8.assets",
+            "path_id": 91,
+            "texture_name": "merger.station.sign.baked"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "红底站牌白色边框中的字样。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "GPT-6 (Codex)",
+        "evidence": "tiered\\agent\\a8ed6d9a262b1c0e409bcb9d62d7040aa967783911874077b6cb75296ee02c71\\17.png",
+        "package_hash": "36029b7c24b7fadb7feaca171b0e8e8bd9bd6eb6573a11da59417815dfb7321f"
+      }
+    }
+  ],
+  "scan_hash": "c398ee10444ea0700b92c715284bc0071e817b85fdfc8b8935311dfa0b1978e7",
+  "plan_hash": "14afbc974f8dcc64fe244bcdb5cfb861ad9a77a3d4ab4ef1a3c7bcb18cb5a9bf",
+  "unresolved_image_ids": [
+    "abb5b67cedba453684ef171152852f2a1d3b952fafebdd97ef5330f728fc6dbb"
+  ],
+  "scope": "visually_confirmed_subset",
+  "human_approval": false
+}

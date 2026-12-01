@@ -1,0 +1,9 @@
+{
+  "method": "Built-in ImageGen, official Steam capsule reference, add 子非鱼汉化",
+  "output": "title.png",
+  "reference_file": "steam-header.jpg",
+  "source": "https://store.steampowered.com/app/1571940/Ctrl_Alt_Ego/",
+  "game": "Ctrl Alt Ego",
+  "date": "2026-12-01",
+  "reference": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1571940/header.jpg?t=1755533047"
+}
