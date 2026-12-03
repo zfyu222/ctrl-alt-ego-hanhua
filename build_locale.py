@@ -4,6 +4,7 @@ import argparse
 import codecs
 import csv
 import io
+import json
 from pathlib import Path
 import re
 
@@ -31,6 +32,7 @@ def build(project, locale, translated, out, source=None):
         raise ValueError("Use a new output directory outside the input locale")
     if source is None:
         source = project / "ctrl-alt-ego_text.csv"
+    sound_cues = json.loads(Path(__file__).with_name("caption_sound_cues.json").read_text(encoding="utf-8"))
     resolver = project_resolutions(project, source, translated)
     payload = {p.relative_to(locale): p.read_bytes() for p in locale.rglob("*") if p.is_file()}
 
@@ -41,6 +43,8 @@ def build(project, locale, translated, out, source=None):
         group, key, _reserved, text = row
         if text.strip():
             row[-1] = resolver.resolve(table_resource(group, key), text)
+            if group.startswith("Captions/"):
+                row[-1] = render_sound_cues(row[-1], sound_cues)
     buffer = io.StringIO(newline="")
     csv.writer(buffer, lineterminator="\n").writerows(rows)
     payload[Path("translations.csv")] = formatted(table, buffer.getvalue(), "\n")
@@ -51,6 +55,7 @@ def build(project, locale, translated, out, source=None):
         for number, timing, message in cue_parts(path):
             resource = f"{relative.as_posix()}#cue={number}"
             translated_message = resolver.resolve(resource, message) if message.strip() else message
+            translated_message = render_sound_cues(translated_message, sound_cues)
             if re.search(r"\n[ \t]*\n", translated_message.replace("\r\n", "\n")):
                 raise ValueError(f"Subtitle translation contains a cue separator: {resource}")
             cues.append(f"{number}\n{timing}\n{translated_message}")
@@ -84,6 +89,13 @@ def build(project, locale, translated, out, source=None):
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(data)
     print(f"Rebuilt {len(payload)} locale files at {out}")
+
+
+def render_sound_cues(message, sound_cues):
+    # Caption authors use brackets for audible events as well as rich-text tags.
+    for cue, rendered in sound_cues.items():
+        message = message.replace(cue, rendered)
+    return message
 
 
 if __name__ == "__main__":

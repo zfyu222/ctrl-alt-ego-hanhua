@@ -26,6 +26,8 @@ def required_glyphs(translated):
         rows = list(csv.reader(stream, strict=True))
     if not rows or any(len(row) != 1 for row in rows):
         raise ValueError("Expected one text per row in the translated CSV")
+    sound_cues = json.loads(Path(__file__).with_name("caption_sound_cues.json").read_text(encoding="utf-8"))
+    rows.extend((cue,) for cue in sound_cues.values())
     return {
         ord(char) for (line,) in rows for char in line
         if not char.isspace() and category(char) not in {"Cc", "Cf"}

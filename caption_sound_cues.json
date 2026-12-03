@@ -1,0 +1,15 @@
+{
+  "<DISTORTED>": "［声音失真］",
+  "<distorted>": "［声音失真］",
+  "<still distorted>": "［声音仍失真］",
+  "<INDISTINCT>": "［听不清］",
+  "<Muffled>": "［声音发闷］",
+  "<CRACKLING>": "［电流杂音］",
+  "<Coughing and spluttering>": "［一阵呛咳］",
+  "<typing noises>": "［打字声］",
+  "[typing noises]": "［打字声］",
+  "[more typing noises]": "［又一阵打字声］",
+  "[even more typing noise]": "［打字声继续］",
+  "[sigh]": "［叹气］",
+  "[cuts out]": "［声音中断］"
+}
